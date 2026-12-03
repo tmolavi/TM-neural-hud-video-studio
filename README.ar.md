@@ -119,3 +119,11 @@ python3 scripts/render_video.py \
 حقوق النشر (c) ٢٠٢٦ **تقي مولوي** ([molavi.pro](https://molavi.pro)).
 
 </div>
+
+<!-- ECOSYSTEM_INTEGRATION_START -->
+## البنية المعمارية والتكامل في المنظومة
+
+- **Ecosystem Layer**: `Layer 5: Runtime & Applications`
+- **Role**: استوديو فيديو القياس عن بُعد HUD مع إعدادات مسبقة للمستودعات الشقيقة (`geo-scope`، `sage-audit`، `molavi-web-intelligence`، `tm-second-brain`).
+- **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
+<!-- ECOSYSTEM_INTEGRATION_END -->
