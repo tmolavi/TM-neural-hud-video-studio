@@ -123,3 +123,11 @@ python3 scripts/render_video.py \
 ## 7. License
 
 MIT License - Copyright (c) 2026 **Taghi Molavi** ([molavi.pro](https://molavi.pro)).
+
+<!-- ECOSYSTEM_INTEGRATION_START -->
+## Architecture & Ecosystem Integration
+
+- **Ecosystem Layer**: `Layer 5: Runtime & Applications`
+- **Role**: Deterministic HUD telemetry video studio providing presets for sibling ecosystem repositories (`geo-scope`, `sage-audit`, `molavi-web-intelligence`, `tm-second-brain`).
+- **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
+<!-- ECOSYSTEM_INTEGRATION_END -->

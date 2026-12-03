@@ -115,3 +115,11 @@ python3 scripts/render_video.py \
 
 [MIT Lisenziyası](LICENSE) altında buraxılmışdır.  
 Müəlliflik Hüququ (c) 2026 **Tağı Mövləvi** ([molavi.pro](https://molavi.pro)).
+
+<!-- ECOSYSTEM_INTEGRATION_START -->
+## Memarlıq və Ekosistem İnteqrasiyası
+
+- **Ecosystem Layer**: `Layer 5: Runtime & Applications`
+- **Role**: Qardaş ekosistem repozitorları (`geo-scope`, `sage-audit`, `molavi-web-intelligence`, `tm-second-brain`) üçün hazır profillər təqdim edən deterministik HUD video studiyası.
+- **Core OS**: [`molavi-agentic-os`](https://github.com/tmolavi/molavi-agentic-os) | **Evolving Memory**: [`tm-second-brain`](https://github.com/tmolavi/tm-second-brain) | **MCP GEO Facade**: [`mcp-geo-server`](https://github.com/tmolavi/mcp-geo-server)
+<!-- ECOSYSTEM_INTEGRATION_END -->
