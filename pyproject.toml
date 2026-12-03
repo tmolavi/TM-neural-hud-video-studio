@@ -22,3 +22,7 @@ Agency = "https://inten.asia"
 
 [project.scripts]
 neural-hud = "scripts.render_video:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["scripts*", "templates*"]
